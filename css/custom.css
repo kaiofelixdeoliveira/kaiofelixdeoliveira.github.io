@@ -1152,10 +1152,10 @@ hr {
 /* ==========================================================================
    13. Animações de entrada
    ========================================================================== */
+/* Conteúdo sempre visível: sem esconder seções até a rolagem */
 .kf-reveal {
-    opacity: 0;
-    transform: translateY(1.75rem);
-    transition: opacity 0.7s var(--kf-ease), transform 0.7s var(--kf-ease);
+    opacity: 1;
+    transform: none;
 }
 
 .kf-reveal.is-visible {
